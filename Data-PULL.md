@@ -1,4 +1,4 @@
-A library for pulling data from JSON resources into a Enonic XP repository to be used in an APP or as migration to Enonic XP.
+A library for pulling data from resources into a Enonic XP repository to be used in an APP or as migration to Enonic XP.
 
 ## Why?
 
