@@ -66,7 +66,7 @@ When data is going to be stored we need to tell where and how to store the data.
 		},...
 ```
 
-### Configuration fields settings for the data above.
+### Configuration fields settings for the response data.
 
 ***store.dataPath***
 
