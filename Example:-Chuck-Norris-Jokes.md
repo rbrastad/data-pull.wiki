@@ -9,8 +9,10 @@ Data PULL uses a JSON configuration for pulling and storing data. The configurat
 The configuration below pulls data from an url, create the repo and stores each data node in the result in the created repo.
 
 ```javascript
+// Include data pull into youre JS file.
 var dataPull = require("/lib/data-pull");
 
+// Create a configuration.
 var dataPullConfig = {
         pull : {
             request: {
@@ -35,6 +37,7 @@ var dataPullConfig = {
         }
     };
 
+// do the configuration
 var result = dataPull.pullDataByConfig( dataPullConfig );
 ```
 ### Pull
