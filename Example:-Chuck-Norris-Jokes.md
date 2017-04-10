@@ -6,7 +6,7 @@ Data PULL uses a JSON configuration for pulling and storing data. The configurat
 - Pull,  Where is the data going to be pulled from.
 - Store, Where is data going to be stored
 
-The configuration below contains what needed to pull data from an url, create a repo and store each data element in the result in the repo. 
+The configuration below pulls data from an url, create the repo and stores each data element in the result in the created repo.
 
 ```javascript
 var dataPullConfig = {
