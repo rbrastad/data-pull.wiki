@@ -25,3 +25,8 @@ When developing APPs you often need some external data to search in or add to yo
 ### Examples
 
 
+
+
+All code examples can be found here: https://github.com/rbrastad/data-pull/tree/master/lib-data-pull-test/src/main/resources/site/services and are implemented as a service for easy testing. 
+
+
