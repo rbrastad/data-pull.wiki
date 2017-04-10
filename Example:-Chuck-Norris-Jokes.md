@@ -73,11 +73,6 @@ Data returned from the request is JSON som we need to tell where we can find dat
 		},...
 ```
 
-### Examples
-
-All Examples can be found here: https://github.com/rbrastad/data-pull/tree/master/lib-data-pull-test/src/main/resources/site/services and are implemented as a service for easy testing. 
-
-
 ### External resources
 
 http-client: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_http-client.html
