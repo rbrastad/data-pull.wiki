@@ -1,6 +1,12 @@
 In this example we are going to pull Chuck Norris jokes from https://api.chucknorris.io/jokes/search?query=music  and store the result into a new repository created with data pull.
 
 ## Configuration
+Data PULL uses a JSON configuration for pulling and storing data. The configuration contains of two parts.
+
+- Pull,  Where is the data going to be pulled from.
+- Store, Where is data going to be stored
+
+The configuration below contains what needed to pull data from an url, create a repo and store each data element in the result in the repo. 
 
 ```javascript
 var dataPullConfig = {
@@ -31,13 +37,6 @@ var dataPullConfig = {
 
     var result = dataPull.pullDataByConfig( dataPullConfig );
 ```
-
-Data PULL uses a JSON configuration for pulling and storing data. The configuration contains of two parts.
-
-- Pull,  Where is the data going to be pulled from.
-- Store, Where is data going to be stored
-
-
 ### Pull
 
 Where is the data.
