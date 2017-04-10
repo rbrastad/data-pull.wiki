@@ -16,7 +16,7 @@ When developing APPs you often need some external data to search in or add to yo
         }
 ```
 
-*** include the library in your code ***
+***include the library in your code***
 
 ```javascript
  var dataPull = require("/lib/data-pull");
@@ -97,11 +97,6 @@ Data returned from the request is JSON som we need to tell where we can find dat
 		value: "chuck norris can play angry birds, listen to music and watch movies on a pay-phone... and all for free"
 		},...
 ```
-
-
-
-
-
 
 ### Examples
 
