@@ -1,4 +1,4 @@
-In this example we are going to pull Chuck Norris jokes from https://api.chucknorris.io/jokes/search?query=music  and store the result into a new repository created with data pull.
+In this example we are going to pull Chuck Norris jokes from https://api.chucknorris.io/jokes/search?query=music  and store the result into a new repository.
 
 ## Configuration
 Data PULL uses a JSON configuration for pulling and storing data. The configuration contains of two parts.
