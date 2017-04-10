@@ -65,6 +65,8 @@ When data is going to be stored we need to tell where and how to store the data.
 		},...
 ```
 
+### Configuration fields settings for the data above.
+
 ***store.dataPath***
 
 Data returned from the request is JSON som we need to tell where we can find data. In the response data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
