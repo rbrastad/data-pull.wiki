@@ -46,10 +46,6 @@ http-client: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-l
 
 When data is going to be stored we need to tell where and how to store the data. This is done in the store configuration node.
 
-***store.dataPath***
-
-Data returned from the request is JSON som we need to tell where we can find data. In the response data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
-
 Example of the returned data.
 ```javascript
  {
@@ -70,6 +66,10 @@ Example of the returned data.
 		value: "chuck norris can play angry birds, listen to music and watch movies on a pay-phone... and all for free"
 		},...
 ```
+
+***store.dataPath***
+
+Data returned from the request is JSON som we need to tell where we can find data. In the response data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
 
 **node**
 
