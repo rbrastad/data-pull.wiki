@@ -79,6 +79,4 @@ The node configuration says how we are going to store each element in the respon
 
 The namefield maps the value from the element with this value to the name field. When setting this field we create a unique field that can be used for updating the node later.
 
-### External resources
-
-http-client: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_http-client.html
+## repo
