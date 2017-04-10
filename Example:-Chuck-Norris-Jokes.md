@@ -1,6 +1,6 @@
 This example show how you can get start pulling data from an API and save the data in an repository.
 
-The example get data from: 
+The full example can be viewed here: https://github.com/rbrastad/data-pull/blob/master/lib-data-pull-test/src/main/resources/site/services/data-pull-chuck-norris/data-pull-chuck-norris.js
 
 ### Configuration
 
