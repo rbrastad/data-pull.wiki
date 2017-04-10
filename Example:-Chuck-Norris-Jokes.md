@@ -81,6 +81,7 @@ The node configuration says how we are going to store each node in the response.
 The namefield maps the value from the element with this value to the name field. When setting this field we create a unique field that can be used for updating the node later.
 
 **store.repo**
+
 Where is the data going to be stored. The configuration for the repo node uses the same configuration syntax found in RepoConnection, repo and Node library for creating and connecting to a repository.
 
 **store.repo.connect**
