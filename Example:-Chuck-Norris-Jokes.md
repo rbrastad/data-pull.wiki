@@ -37,7 +37,7 @@ var dataPullConfig = {
 ```
 ### Pull
 
-***Request***
+***pull.request***
 The request node uses the same configuration as http-client library and is configured the same way. The example above shows a simple GET from the url: https://api.chucknorris.io/jokes/search?query=music
 
 ### Store
