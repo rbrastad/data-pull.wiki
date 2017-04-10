@@ -75,7 +75,7 @@ The node configuration says how we are going to store each element in the respon
 
 ***node.nameField***
 
-The namefield maps the value from the element with this value to the name field. By setting thsi field we create a unique id field that can be used for updating the saved node later.
+The namefield maps the value from the element with this value to the name field. When setting this field we create a unique field that can be used for updating the node later.
 
 ### External resources
 
