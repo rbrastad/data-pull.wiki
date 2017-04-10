@@ -46,9 +46,9 @@ When data is going to be stored we need to tell where and how to store the data.
 
 ***dataPath***
 
-Data returned from the request is JSON som we need to tell where we can find data. In the repsonse data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
+Data returned from the request is JSON som we need to tell where we can find data. In the response data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
 
-Example of the returned data. We can see that the result node contains the data we want to store.  
+Example of the returned data.
 ```javascript
  {
 	total: 25,
