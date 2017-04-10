@@ -35,7 +35,7 @@ var dataPullConfig = {
         }
     };
 
-    var result = dataPull.pullDataByConfig( dataPullConfig );
+var result = dataPull.pullDataByConfig( dataPullConfig );
 ```
 ### Pull
 
