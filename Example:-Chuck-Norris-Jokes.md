@@ -16,7 +16,6 @@ var dataPullConfig = {
                 method: "GET"
             }
         },
-
         store : {
             dataPath: "result",
             node : {
@@ -32,7 +31,6 @@ var dataPullConfig = {
                 }
             }
         }
-
     };
 
     var result = dataPull.pullDataByConfig( dataPullConfig );
