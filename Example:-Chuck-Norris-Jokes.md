@@ -45,7 +45,7 @@ Where is the data.
 ***Request***
 The request node and uses the same configuration as http-client library and can be configured the same way. The example above shows a simple GET from the url: https://api.chucknorris.io/jokes/search?query=music
 
-## Store
+### Store
 
 When data is going to be stored we need to tell where and how to store the data.
 
