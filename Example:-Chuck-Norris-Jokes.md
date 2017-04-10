@@ -6,7 +6,7 @@ Data PULL uses a JSON configuration for pulling and storing data. The configurat
 - Pull,  Where is the data going to be pulled from.
 - Store, Where is data going to be stored
 
-The configuration below pulls data from an url, create the repo and stores each data element in the result in the created repo.
+The configuration below pulls data from an url, create the repo and stores each data node in the result in the created repo.
 
 ```javascript
 var dataPullConfig = {
@@ -70,11 +70,11 @@ When data is going to be stored we need to tell where and how to store the data.
 
 ***store.dataPath***
 
-Data returned from the request is JSON som we need to tell where we can find data. In the response data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
+Data returned from the request is JSON som we need to tell where we can find data. In the response data below we can see that the data is in the result node of the response. So the dataPath value is set to "result"
 
 **node**
 
-The node configuration says how we are going to store each element in the response. 
+The node configuration says how we are going to store each node in the response. 
 
 ***node.nameField***
 
