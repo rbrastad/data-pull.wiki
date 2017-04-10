@@ -83,10 +83,15 @@ The namefield maps the value from the element with this value to the name field.
 **store.repo**
 Where is the data going to be stored. The configuration for the repo node uses the same configuration syntax found in RepoConnection, repo and Node library for creating and connecting to a repository.
 
-**store.repo.create**
+**store.repo.connect**
 
 Uses the same configuration as in the repo create library 
 
-http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_repo.html#.create
+
+**store.repo.create**
+
+Uses the same configuration as in the node connect library 
+
+http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_node.html#.connect
 
 
