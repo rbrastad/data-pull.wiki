@@ -40,6 +40,8 @@ var dataPullConfig = {
 ***pull.request***
 The request node uses the same configuration as http-client library and is configured the same way. The example above shows a simple GET from the url: https://api.chucknorris.io/jokes/search?query=music
 
+http-client: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_http-client.html
+
 ### Store
 
 When data is going to be stored we need to tell where and how to store the data. This is done in the store configuration node.
