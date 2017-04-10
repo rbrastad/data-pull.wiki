@@ -44,7 +44,7 @@ The request node uses the same configuration as http-client library and is confi
 
 When data is going to be stored we need to tell where and how to store the data. This is done in the store configuration node.
 
-***dataPath***
+***store.dataPath***
 
 Data returned from the request is JSON som we need to tell where we can find data. In the response data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
 
