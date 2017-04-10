@@ -25,6 +25,9 @@ When developing APPs you often need some external data to search in or add to yo
 ### Examples
 
 ## Chuck Norris 
+An example how to pull Chuck Norris jokes from an external url and store it in an repo. 
+
+https://github.com/rbrastad/data-pull/wiki/Example:-Chuck-Norris-Jokes
 
 
 
