@@ -1,6 +1,8 @@
-### Example
+# Example
 
-An example where we are going to pull Chuck Norris jokes (https://api.chucknorris.io/jokes/search?query=music ) and store the result into a new repository.
+In this example we are going to pull Chuck Norris jokes from https://api.chucknorris.io/jokes/search?query=music  and store the result into a new repository.
+
+##Configuration
 
 ```javascript
 var dataPullConfig = {
