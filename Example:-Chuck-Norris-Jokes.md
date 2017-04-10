@@ -39,19 +39,18 @@ var dataPullConfig = {
 ```
 ### Pull
 
-Where is the data.
-
 ***Request***
-The request node and uses the same configuration as http-client library and can be configured the same way. The example above shows a simple GET from the url: https://api.chucknorris.io/jokes/search?query=music
+The request node uses the same configuration as http-client library and is configured the same way. The example above shows a simple GET from the url: https://api.chucknorris.io/jokes/search?query=music
 
 ### Store
 
-When data is going to be stored we need to tell where and how to store the data.
+When data is going to be stored we need to tell where and how to store the data. This is done in the store configuration node.
 
 ***dataPath***
 
 Data returned from the request is JSON som we need to tell where we can find data. In the repsonse data below we can see that the data is in the result element from the response. So the dataPath value is set to "result"
 
+Example of the returned data. We can see that the result node contains the data we want to store.  
 ```javascript
  {
 	total: 25,
