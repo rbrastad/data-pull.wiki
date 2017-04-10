@@ -4,7 +4,7 @@ The example get data from:
 
 ### Configuration
 
-`var dataPullConfig = {
+```javascript var dataPullConfig = {
         // Where to pull data from the response should be in JSON.
         pull : {
             // Same config as http-client request: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_http-client.html#.request
@@ -49,4 +49,4 @@ The example get data from:
 
     // Do config and ge tthe result
     var result = dataPull.pullDataByConfig( dataPullConfig );
-`
+```
