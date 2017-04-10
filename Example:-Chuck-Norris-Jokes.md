@@ -44,9 +44,7 @@ http-client: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-l
 
 ### Store
 
-When data is going to be stored we need to tell where and how to store the data. This is done in the store configuration node.
-
-Example of the returned data.
+When data is going to be stored we need to tell where and how to store the data. This is done in the store configuration node. Below is an example of the returned data.
 ```javascript
  {
 	total: 25,
