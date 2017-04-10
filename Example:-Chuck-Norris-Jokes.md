@@ -38,6 +38,7 @@ var dataPullConfig = {
 ### Pull
 
 ***pull.request***
+
 The request node uses the same configuration as http-client library and is configured the same way. The example above shows a simple GET from the url: https://api.chucknorris.io/jokes/search?query=music
 
 http-client: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_http-client.html
@@ -80,8 +81,12 @@ The node configuration says how we are going to store each element in the respon
 The namefield maps the value from the element with this value to the name field. When setting this field we create a unique field that can be used for updating the node later.
 
 **store.repo**
-Where is the data going to be stored. The configuration for the repo node uses the same configuration syntax found in RepoConnection and Node library for creating and connecting to a repository.
+Where is the data going to be stored. The configuration for the repo node uses the same configuration syntax found in RepoConnection, repo and Node library for creating and connecting to a repository.
 
+**store.repo.create**
 
+Uses the same configuration as in the repo create library 
+
+http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_repo.html#.create
 
 
