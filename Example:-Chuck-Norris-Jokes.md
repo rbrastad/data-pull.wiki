@@ -69,6 +69,11 @@ Example of the returned data.
 		},...
 ```
 
+**node**
+The node configuration says how we are going to store each element in the response. 
+
+nameField
+
 ### External resources
 
 http-client: http://repo.enonic.com/public/com/enonic/xp/docs/6.9.3/docs-6.9.3-libdoc.zip!/module-lib_xp_http-client.html
