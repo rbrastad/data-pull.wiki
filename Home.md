@@ -4,7 +4,7 @@ A library for pulling data from resources into a Enonic XP repository to be used
 
 ### Why?
 
-When developing APPs you often need some external data to search in or add to your app. This library can be used to pull data from an external endpoint and save it to a repository. When the data is in Enonic XP you can use it to create a search App or use the data to create fast search and lookups.
+When developing APPs you often need some external data to search in or add to your app. This library can be used to pull data from an external endpoint and save it to a repository. When the data is in Enonic XP you can use it to create fast search and lookups.
 
 ### How?
 
