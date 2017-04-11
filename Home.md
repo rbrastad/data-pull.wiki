@@ -1,10 +1,13 @@
 # Data PULL
 
-A library for pulling data from resources into a Enonic XP repository to be used in an APP or as migration step to Enonic XP.
+A library for pulling data from resources into a Enonic XP repository to be used in an APP for easy access and search. 
 
-## Why?
+When developing APPs you often need some external data to search in or add to your app. This library can be used to pull data from a REST API resource and store them. 
 
-When developing APPs you often need some external data to search in or add to your app. This library can be used to pull data from an external endpoint and save it to a repository that can be used by Enonic XP.
+The library can be used for:
+- Pull data so they can be search on.
+- Migrating data to Enonic XP.
+- Pull data for easy access in its own repository.
 
 ## Usage
 
