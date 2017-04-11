@@ -22,9 +22,8 @@ When developing APPs you often need some external data to search in or add to yo
  var dataPull = require("/lib/data-pull");
 ```
 
-## Examples
+## Getting started
 
-### Getting started 
 To get started and get a overview what the library do take a look at the Chuck Norris jokes example here: https://github.com/rbrastad/data-pull/wiki/Example:-Chuck-Norris-Jokes
 
 
